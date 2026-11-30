@@ -5,9 +5,9 @@ public class Practice12 {
 	double itemPrice;
 	int discount;
 	char grade;
+	
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
+		
 	}
 
 }
