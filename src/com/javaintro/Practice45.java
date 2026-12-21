@@ -8,8 +8,6 @@ public class Practice45 {
 	Practice45(int length,int breadth) {
 		this.length=length;
 		this.breadth=breadth;
-		//this.area=area;
-		//this.perimeter=perimeter;
 		area=length*breadth;
 		perimeter=2*(length+breadth);
 	}
