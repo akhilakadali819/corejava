@@ -19,7 +19,7 @@ public class Practice27 {
 
 		/// Reading the Firt Name & Last Name data from the console
 		System.out.println("Enter your First name : ");
-		//sc.nextLine();
+		sc.nextLine();
 		String fn = sc.nextLine();
 		System.out.println("Enter your last name : ");
 		String ln = sc.next();
